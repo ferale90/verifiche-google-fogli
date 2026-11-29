@@ -1,0 +1,29 @@
+Materia	Codice	Abilità	Competenza
+Matematica	CAL	Calcolare con numeri interi e razionali, potenze e radici (a mente, per iscritto, con strumenti), valutando l'ordine di grandezza e approssimando correttamente	C1 Calcolo
+Matematica	LET	Usare la lettera come simbolo e come variabile per generalizzare e rappresentare relazioni	C1 Calcolo
+Matematica	POL	Operare con polinomi e frazioni algebriche e fattorizzare, scegliendo le manipolazioni in vista di un obiettivo	C1 Calcolo
+Matematica	EQU	Risolvere equazioni e sistemi e interpretarne le soluzioni	C1 Calcolo
+Matematica	COS	Eseguire costruzioni geometriche con riga e compasso e/o strumenti informatici, giustificandole	C2 Geometria
+Matematica	FIG	Usare le proprietà delle figure (perimetri, aree, isometrie) per risolvere problemi del piano	C2 Geometria
+Matematica	DIM	Comprendere dimostrazioni, sviluppare semplici catene deduttive, usare esempi e controesempi	C2 Geometria
+Matematica	DAT	Raccogliere, organizzare e rappresentare un insieme di dati	C3 Dati
+Matematica	IND	Calcolare e interpretare valori medi e misure di variabilità	C3 Dati
+Matematica	RAP	Passare da una rappresentazione all'altra (verbale, numerica, simbolica, grafica)	C3 Dati
+Matematica	MOD	Tradurre un problema reale in un'equazione o in un sistema, risolverlo e interpretare le soluzioni	C4 Problemi
+Matematica	STR	Individuare una strategia risolutiva, giustificare il procedimento e controllare il risultato	C4 Problemi
+Matematica	LIN	Usare correttamente il linguaggio specifico e comunicare i procedimenti	C4 Problemi
+Fisica	MET	Riconoscere le fasi del metodo sperimentale e le variabili in un esperimento	F3 Misura
+Fisica	MIS	Effettuare semplici misure, determinarne le incertezze e valutarne l'attendibilità	F3 Misura
+Fisica	UNI	Usare il Sistema Internazionale, la notazione scientifica e le cifre significative	F3 Misura
+Fisica	DAT	Raccogliere e rappresentare dati in tabelle e grafici con l'approssimazione adeguata	F3 Misura
+Fisica	REL	Riconoscere relazioni tra grandezze (proporzionalità diretta, inversa, lineare, quadratica)	F2 Problemi
+Fisica	STI	Stimare ordini di grandezza con ragionamenti "alla Fermi"	F2 Problemi
+Fisica	BIL	Applicare il bilancio energetico a scambi termici e cambiamenti di stato	F2 Problemi
+Fisica	OTT	Ricavare l'immagine di un oggetto con le regole dell'ottica geometrica	F2 Problemi
+Fisica	PRB	Affrontare problemi reali: dati significativi, superflui e mancanti; plausibilità del risultato	F2 Problemi
+Fisica	TEM	Distinguere una misura di temperatura da una misura di energia scambiata (calore)	F1 Osservazione
+Fisica	FEN	Spiegare fenomeni termici e ottici della vita quotidiana con i modelli studiati	F1 Osservazione
+Fisica	VIS	Descrivere colori percepiti e spettrali, l'occhio umano e i difetti della vista	F1 Osservazione
+Fisica	SIM	Usare foglio elettronico e simulazioni per elaborare dati e studiare fenomeni	F4 Strumenti informatici
+Fisica	ENE	Contribuire in modo argomentato a discussioni su semplici scelte energetiche	F5 Scienza e società
+Fisica	LIN	Usare correttamente il linguaggio specifico	Trasversale
