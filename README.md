@@ -4,6 +4,9 @@ Uno script per **Fogli Google** (Google Apps Script) pensato per i docenti: tras
 
 È nato per matematica e fisica in un liceo della Provincia autonoma di Trento, ma funziona con qualsiasi materia in cui una verifica si divide in esercizi e sottopunti.
 
+Codice scritto con l'aiuto dell'assistente IA [Claude](https://claude.ai/) (Anthropic); progettato, provato e mantenuto dall'autore.
+(Claude Opus 5.5, novembre 2026)
+
 > **Licenza:** software libero e open source con licenza **EUPL 1.2**: puoi usarlo, copiarlo, modificarlo e condividerlo; chi distribuisce versioni modificate deve renderle disponibili con la stessa licenza. Vedi [Licenza](#licenza).
 
 ---
